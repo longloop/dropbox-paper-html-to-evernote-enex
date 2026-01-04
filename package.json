@@ -1,0 +1,32 @@
+{
+  "name": "paper-html-to-enex",
+  "version": "1.0.0",
+  "description": "CLI to convert HTML files into Evernote ENEX notes",
+  "main": "html-to-enex.js",
+  "bin": {
+    "html-to-enex": "./html-to-enex.js"
+  },
+  "scripts": {
+    "start": "node html-to-enex.js",
+    "convert": "node html-to-enex.js",
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": [
+    "evernote",
+    "enex",
+    "html",
+    "converter",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "inline-css": "^3.0.0",
+    "jsdom": "^27.4.0",
+    "minimist": "^1.2.8",
+    "sanitize-html": "^2.11.0"
+  }
+}
